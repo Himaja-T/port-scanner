@@ -14,7 +14,7 @@ This is a Python-based port scanner that scans a target system to identify open 
 
 ## How to Run :
 1. Clone the repository:
-   git clone https://github.com/your-username/port-scanner.git
+   git clone https://github.com/Himaja-T/port-scanner.git
 
 2. Navigate to the folder:
    cd port-scanner
