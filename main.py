@@ -21,4 +21,4 @@ if open_ports:
     for port in open_ports:
         print(f"Port {port} is OPEN")
 else:
-    print("No open ports found")
+    print("No open ports were found")
